@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0d12" />
+    <title>Portfolio City — 3D Open World Portfolio</title>
+    <meta name="description" content="A drivable 3D open-world portfolio. Explore stores for web, app, and AI projects." />
+    <meta property="og:title" content="Portfolio City" />
+    <meta property="og:description" content="Drive around a 3D portfolio city." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-deep: #07090f;
+        --bg-panel: #0d1220;
+        --bg-card: #131a2b;
+        --line: #1f2740;
+        --text: #eef1f7;
+        --text-dim: #8a91a8;
+        --gold: #f5c842;
+        --magenta: #ff3d8a;
+        --cyan: #5fe9ff;
+        --amber: #ff9d3a;
+        --display: 'Bebas Neue', 'Impact', sans-serif;
+        --body: 'DM Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+        --mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+      }
+      html, body, #root {
+        margin: 0;
+        height: 100%;
+        background: var(--bg-deep);
+        color: var(--text);
+        font-family: var(--body);
+        overscroll-behavior: none;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+      body { overflow: hidden; }
+      * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+      canvas { touch-action: none; }
+      kbd {
+        font-family: var(--mono);
+        background: linear-gradient(180deg, #1c2238 0%, #131a2b 100%);
+        border: 1px solid var(--line);
+        border-bottom-width: 2px;
+        padding: 2px 8px;
+        border-radius: 5px;
+        font-size: 12px;
+        letter-spacing: 0.5px;
+      }
+      ::selection { background: var(--magenta); color: #07090f; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
